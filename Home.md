@@ -6,6 +6,7 @@ This game is a prison escape game where there are 4 different ending. In the gam
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
+![UML Digram](https://github.com/RonanDemelo/App06_RonanDeMelo_WilliamDeeley_JamesPjetri/blob/main/UML.png)
 *The student should add a use case diagram summarising the functionality of the game* 
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
