@@ -21,6 +21,8 @@ The design must be an extension of this basic design.
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
 
+[Testing Terminal](https://github.com/RonanDemelo/App06_RonanDeMelo_WilliamDeeley_JamesPjetri/blob/main/Testing.txt)
+[Testing Table](https://github.com/RonanDemelo/App06_RonanDeMelo_WilliamDeeley_JamesPjetri/blob/main/Testing.docx)
  
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
